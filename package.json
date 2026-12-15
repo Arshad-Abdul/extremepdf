@@ -1,0 +1,25 @@
+{
+  "name": "extreme-pdf-tools",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "archiver": "^8.0.0",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "gtts": "^0.2.1",
+    "multer": "^2.3.0",
+    "mysql2": "^3.24.2",
+    "pdf-lib": "^1.17.1",
+    "pdf-parse": "^1.1.1",
+    "sharp": "^0.35.4",
+    "tesseract.js": "^7.0.0"
+  }
+}
